@@ -167,15 +167,10 @@ $$
 Aquí, $\mu$ es el coeficiente de fricción. En este modelo sencillo:
 
 $$
-\mathbf J_t=
+\mathbf{J}_t =
 \begin{cases}
-\mathbf 0,
-& \|\mathbf J_t^*\|=0 \\[6pt]
-\mathbf J_t^*
-\min\left(
-1,\frac{\mu j_n}{\|\mathbf J_t^*\|}
-\right),
-& \|\mathbf J_t^*\|>0
+\mathbf{0}, & \|\mathbf{J}_t^{\ast}\| = 0 \\[6pt]
+\mathbf{J}_t^{\ast} \min\left(1, \dfrac{\mu j_n}{\|\mathbf{J}_t^{\ast}\|}\right), & \|\mathbf{J}_t^{\ast}\| > 0
 \end{cases}
 $$
 
@@ -206,19 +201,11 @@ $$
 ### Velocidades angulares
 
 $$
-\boldsymbol\omega_A'
-=
-\boldsymbol\omega_A
--\frac{R_A}{I_A}
-(\mathbf n\times\mathbf J_t)
+\boldsymbol{\omega}_A' = \boldsymbol{\omega}_A - \frac{R_A}{I_A} (\mathbf{n} \times \mathbf{J}_t)
 $$
 
 $$
-\boldsymbol\omega_B'
-=
-\boldsymbol\omega_B
--\frac{R_B}{I_B}
-(\mathbf n\times\mathbf J_t)
+\boldsymbol{\omega}_B' = \boldsymbol{\omega}_B - \frac{R_B}{I_B} (\mathbf{n} \times \mathbf{J}_t)
 $$
 
 Ambos cambios angulares tienen el mismo signo porque los impulsos son opuestos y actúan en lados opuestos de las esferas.
