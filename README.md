@@ -155,13 +155,7 @@ El giro no contribuye a $u_n$ para esferas ideales, pero sí puede contribuir al
 El impulso necesario para eliminar el deslizamiento sería:
 
 $$
-\mathbf J_t^*
-=
--\frac{\mathbf u_t}
-{
-\frac{1}{m_A}+\frac{1}{m_B}
-+\frac{R_A^2}{I_A}+\frac{R_B^2}{I_B}
-}
+\mathbf{J}_t^{\ast} = -\frac{\mathbf{u}_t}{\frac{1}{m_A} + \frac{1}{m_B} + \frac{R_A^2}{I_A} + \frac{R_B^2}{I_B}}
 $$
 
 Sin embargo, la fricción limita su magnitud:
