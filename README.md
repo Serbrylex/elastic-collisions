@@ -169,7 +169,7 @@ Aquí, $\mu$ es el coeficiente de fricción. En este modelo sencillo:
 $$
 \mathbf{J}_t =
 \begin{cases}
-\mathbf{0}, & \|\mathbf{J}_t^{\ast}\| = 0 \\[6pt]
+\mathbf{0}, & \|\mathbf{J}_t^{\ast}\| = 0 \\
 \mathbf{J}_t^{\ast} \min\left(1, \dfrac{\mu j_n}{\|\mathbf{J}_t^{\ast}\|}\right), & \|\mathbf{J}_t^{\ast}\| > 0
 \end{cases}
 $$
@@ -235,30 +235,26 @@ Con este modelo, $e=1$ y $\mu=0$ conserva la energía cinética total. Con fricc
 Sin fuerzas ni torques externos:
 
 $$
-\mathbf x(t+\Delta t)
-=
-\mathbf x(t)+\mathbf v\,\Delta t
+\mathbf{x}(t + \Delta t) = \mathbf{x}(t) + \mathbf{v}\,\Delta t
 $$
 
 $$
-\boldsymbol\omega(t+\Delta t)=\boldsymbol\omega(t)
+\boldsymbol{\omega}(t + \Delta t) = \boldsymbol{\omega}(t)
 $$
 
 La orientación se actualiza mediante una rotación de ángulo:
 
 $$
-\Delta\theta=\|\boldsymbol\omega\|\Delta t
+\Delta\theta = \|\boldsymbol{\omega}\|\Delta t
 $$
 
 Alrededor del eje:
 
 $$
-\hat{\mathbf a}
-=
-\frac{\boldsymbol\omega}{\|\boldsymbol\omega\|}
+\hat{\mathbf{a}} = \frac{\boldsymbol{\omega}}{\|\boldsymbol{\omega}\|}
 $$
 
-Si $\boldsymbol\omega=\mathbf0$, no hay rotación.
+Si $\boldsymbol{\omega} = \mathbf{0}$, no hay rotación.
 
 En 3D, conviene acumular estas rotaciones con una **matriz o un cuaternión**, no sumando directamente las componentes del spin a ángulos Euler.
 
@@ -272,12 +268,5 @@ En 3D, conviene acumular estas rotaciones con una **matriz o un cuaternión**, n
 - Verificar que, sin fuentes externas, la energía total no aumente:
 
 $$
-E_{\text{total}}
-=
-\sum_i
-\left(
-\frac12m_i\|\mathbf v_i\|^2
-+
-\frac12I_i\|\boldsymbol\omega_i\|^2
-\right)
+E_{\text{total}} = \sum_i \left( \frac{1}{2} m_i \|\mathbf{v}_i\|^2 + \frac{1}{2} I_i \|\boldsymbol{\omega}_i\|^2 \right)
 $$
